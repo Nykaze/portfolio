@@ -15,6 +15,9 @@ desktop.ini
 # Build temporario do workflow
 _site/
 
+# Prévia local e relatório de revisão
+/previa/
+
 # Env
 .env
 .env.local

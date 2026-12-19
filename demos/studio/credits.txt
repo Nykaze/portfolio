@@ -1,0 +1,7 @@
+Example photography from Unsplash — https://unsplash.com/license
+
+pavilion.webp  https://unsplash.com/photos/modern-house-with-stone-wall-sh2gc8APbEk
+courtyard.webp  https://unsplash.com/photos/white-concrete-house-near-green-tree-during-daytime-4ojhpgKpS68
+terrace.webp  https://unsplash.com/photos/modern-living-room-with-large-windows-and-scenic-view-12WFO8yWrsw
+
+Font: manrope via Fontsource (see OFL.txt).

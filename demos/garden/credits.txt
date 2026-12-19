@@ -1,0 +1,6 @@
+Example photography from Unsplash — https://unsplash.com/license
+
+lavender.webp  https://unsplash.com/photos/a-brick-archway-gate-in-a-garden-with-lavender-flowers-J3tC6O4DZiM
+arbor.webp  https://unsplash.com/photos/brick-path-through-garden-arbor-XfqGuWevmvs
+
+Font: cormorant-garamond via Fontsource (see OFL.txt).
